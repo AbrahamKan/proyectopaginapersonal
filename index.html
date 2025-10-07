@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Abraham Kan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="movil.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  <header class="encabezado">
+    <i class="fa-solid fa-bars icono-menu"></i>
+    <div class="contenedor">
+      <nav class="navegacion">
+
+        <h1 class="logo">Abraham<span>Kan</span></h1>
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="inicio">
+      <div class="contenedor contenido-inicio">
+        <div class="texto-inicio">
+          <h2>Hola, soy <span>Abraham Kan</span></h2>
+          <p>Desarrollador web que transforma ideas en experiencias digitales con estilo y precisión.</p>
+          <a href="#proyectos" class="boton">Ver mis proyectos</a>
+        </div>
+        <figure class="imagen-inicio">
+          <img src="img/imagen_fondo.jpg" alt="Presentación personal" class="img-presentacion">
+        </figure>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="sobre-mi">
+      <div class="contenedor">
+        <h2>Sobre mí</h2>
+        <div class="contenido-sobre-mi">
+          <figure>
+            <img src="img/yo.jpeg" alt="Foto de perfil" class="yo">
+          </figure>
+          <div class="texto-sobre-mi">
+            <p>Soy un apasionado del diseño, la programación y la creación de interfaces. Me gusta mantener un equilibrio entre estética y funcionalidad en cada proyecto.</p>
+            <p>Mi enfoque es entregar resultados de calidad con un toque personal, adaptándome a las necesidades de cada cliente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="habilidades">
+      <div class="contenedor">
+        <h2>Habilidades</h2>
+        <div class="lista-habilidades">
+          <div class="habilidad">
+            <h3>HTML / CSS</h3>
+            <span class="nivel">Avanzado</span>
+          </div>
+          <div class="habilidad">
+            <h3>JavaScript</h3>
+            <span class="nivel">Intermedio</span>
+          </div>
+          <div class="habilidad">
+            <h3>Diseño UX/UI</h3>
+            <span class="nivel">Avanzado</span>
+          </div>
+          <div class="habilidad">
+            <h3>Frameworks</h3>
+            <span class="nivel">Intermedio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="proyectos">
+      <div class="contenedor">
+        <h2>Proyectos destacados</h2>
+        <div class="galeria">
+          <article class="tarjeta-proyecto">
+            <img src="img/appmovile.jpeg" alt="Proyecto 1" class="appmovile">
+            <div class="info-proyecto">
+              <h3>Aplicación movil</h3>
+              <p>Aplicación movil orientado a los adultos mayores para la gestión de medicamentos.</p>
+            </div>
+          </article>
+          <article class="tarjeta-proyecto">
+            <img src="img/sukarne.jpeg" alt="Proyecto 2" class="sukarne">
+            <div class="info-proyecto">
+              <h3>Punto de venta</h3>
+              <p>Desarrollamos un punto de venta con un equipo de trabajo con el lenguaje de JavaFX para una sucursal en tabasco.</p>
+            </div>
+          </article>
+          <article class="tarjeta-proyecto">
+            <img src="img/tetris.jpeg" alt="Proyecto 3" class="tetris">
+            <div class="info-proyecto">
+              <h3>Juego Movile</h3>
+              <p>Se desarrolló el famoso juego de tetris como proyecto personal.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="contenedor">
+        <h2>Contacto</h2>
+        <form class="formulario">
+          <input type="text" placeholder="Tu nombre" required>
+          <input type="email" placeholder="Tu correo" required>
+          <textarea placeholder="Tu mensaje" required></textarea>
+          <button type="submit" class="boton">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>&copy; 2025 Abraham Kan - Todos los derechos reservados</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<script>
+  const icono = document.querySelector('.icono-menu');
+  const menu = document.querySelector('.menu');
+
+  icono.addEventListener('click', () => {
+    menu.classList.toggle('activo');
+  });
+</script>
+

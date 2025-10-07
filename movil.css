@@ -1,0 +1,129 @@
+/* ===========================
+   Estilos Responsivos - móvil
+   =========================== */
+
+/* Ícono oculto en pantallas grandes */
+.icono-menu {
+  display: none !important;
+}
+
+/* ===========================
+   PANTALLAS MÁXIMO 700px
+   =========================== */
+@media (max-width: 700px) {
+
+  /* Mostrar el icono y ocultar menú */
+  .icono-menu {
+    display: block !important;
+    font-size: 2rem;
+    color: #24514f;
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  /* Ajuste del encabezado */
+  .encabezado {
+    position: relative;
+  }
+
+  .navegacion {
+    position: relative;
+  }
+
+  /* Ocultar menú horizontal */
+  .menu {
+    display: none;
+    flex-direction: column;
+    background-color: var(--color-secundario, #e0c3fc);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    animation: aparecer 0.3s ease forwards;
+  }
+
+  /* Mostrar menú al hacer clic */
+  .menu.activo {
+    display: flex;
+  }
+
+  /* Links del menú */
+  .menu li {
+    margin: 1rem 0;
+  }
+
+  .menu a {
+    font-size: 1.1rem;
+    color: #24514f;
+  }
+
+  /* Animación */
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Ajuste visual */
+  .contenido-inicio {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagen-inicio img {
+    width: 80%;
+  }
+}
+
+/* ===========================
+   PANTALLAS MÁXIMO 420px
+   =========================== */
+@media (max-width: 420px) {
+
+  .encabezado {
+    background-color: var(--color-secundario, #ffdce0);
+  }
+
+  .icono-menu {
+    right: 20px;
+    top: 15px;
+    font-size: 1.8rem;
+    color: #344;
+  }
+
+  .menu {
+    background-color: var(--color-principal, #b9e3d6);
+    top: 60px;
+  }
+
+  .menu a {
+    color: #24514f;
+    font-weight: 600;
+  }
+
+  .texto-inicio h2 {
+    font-size: 2rem;
+  }
+
+  .imagen-inicio img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .boton {
+    font-size: 1rem;
+    padding: 0.8rem 1.4rem;
+  }
+
+  footer {
+    text-align: center;
+    padding: 1rem;
+  }
+}
